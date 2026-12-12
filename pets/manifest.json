@@ -1,0 +1,80 @@
+{
+  "frame": 240,
+  "columns": 10,
+  "fps": 10,
+  "description": "Recorded from MITRA QML with synthetic microphone and speech levels.",
+  "sources": {
+    "PetAstronaut.qml": "225957d9c6514545c712009713784b6bfa2b9b5135b95c3dcf81f7dfea91e692",
+    "PetBase.qml": "a3e915da49c3de3a6668cd7d06e9453e3962ef0c7dd511bf4ccea3b1768118da",
+    "PetCompanionWidget.qml": "593ef6af1daaf8af9c404d50c7a848b3d7dfec125ba61445d92c2965a4d86a88",
+    "PetEye.qml": "ff5d9b6bc6296089ed4a6f691e39feb1d2444874dcedd31a5d5a86fbeb9bbaaa",
+    "PetGanesha.qml": "d5a081b9414342e333516a6ac298e439a464b41d7cfa5c9a31eb94d3776ad324",
+    "PetGhost.qml": "5ff2f62f45fa0ae08bfd85ae55fa5fd85b08554ce8a7fbc388a7796c6d72a732",
+    "PetKrishna.qml": "0eba6a9f71b7bd45f19d6eeea222fa18fe829b3e8bc93ca333c13c5b369ea969",
+    "PetMouth.qml": "93401b77314eb33327762f937baf01ea5f15c6dbce90f45f221d4661a0c54ba1",
+    "PetNaruto.qml": "0dc956fc622218302214790202532e52e0137fcdba32ce194b6fb8aea40a1976"
+  },
+  "states": [
+    {
+      "id": "starting",
+      "label": "Starting",
+      "offset": 0,
+      "frames": 10
+    },
+    {
+      "id": "idle",
+      "label": "Idle",
+      "offset": 10,
+      "frames": 20
+    },
+    {
+      "id": "listening",
+      "label": "Hearing",
+      "offset": 30,
+      "frames": 20
+    },
+    {
+      "id": "speaking",
+      "label": "Talking",
+      "offset": 50,
+      "frames": 30
+    }
+  ],
+  "pets": [
+    {
+      "id": "krishna",
+      "name": "Krishna",
+      "sheet": "krishna.png",
+      "source_sha256": "0eba6a9f71b7bd45f19d6eeea222fa18fe829b3e8bc93ca333c13c5b369ea969",
+      "sheet_sha256": "ebfa3c042036a69f885fe181f28a5821b2fbb14564bbc53577f37f0f99368026"
+    },
+    {
+      "id": "ganesha",
+      "name": "Ganesha",
+      "sheet": "ganesha.png",
+      "source_sha256": "d5a081b9414342e333516a6ac298e439a464b41d7cfa5c9a31eb94d3776ad324",
+      "sheet_sha256": "4814b30a8d5960904233e4a73abcd98385b11ffdc58f558539b1e8e2e9cb723e"
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "sheet": "ghost.png",
+      "source_sha256": "5ff2f62f45fa0ae08bfd85ae55fa5fd85b08554ce8a7fbc388a7796c6d72a732",
+      "sheet_sha256": "29ef938e77bba702366c78d6addbf85d7985653de084ccbb168619f1813ad8e2"
+    },
+    {
+      "id": "astronaut",
+      "name": "Astronaut",
+      "sheet": "astronaut.png",
+      "source_sha256": "225957d9c6514545c712009713784b6bfa2b9b5135b95c3dcf81f7dfea91e692",
+      "sheet_sha256": "6ed91b8100096aaa6fed43fea20bb328443552a78fcd307d8c7170bcfccdfb93"
+    },
+    {
+      "id": "naruto",
+      "name": "Naruto",
+      "sheet": "naruto.png",
+      "source_sha256": "0dc956fc622218302214790202532e52e0137fcdba32ce194b6fb8aea40a1976",
+      "sheet_sha256": "772c1061350fb4a9e05210168355d8aae99caa37510a7f632add635e7073539a"
+    }
+  ]
+}

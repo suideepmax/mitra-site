@@ -1,9 +1,10 @@
 1:"$Sreact.fragment"
-2:I[9766,[],""]
-3:I[8924,[],""]
-13:I[7150,[],""]
+2:I[9988,[],""]
+3:I[9394,[],""]
+14:I[7536,[],""]
 :HL["/mitra-site/_next/static/css/7b61eea54c400edc.css","style"]
-:HL["/mitra-site/_next/static/css/660249c502f130c7.css","style"]
+:HL["/mitra-site/_next/static/css/199c384a0c33b5a4.css","style"]
+:HL["/mitra-site/_next/static/css/bb97f7673c44f086.css","style"]
 4:T1e0b,<div class="wrap">
   <div class="hhero">
     <div class="htxt">
@@ -40,47 +41,54 @@
 <!--teaser-->
 <div class="teaser" id="teaser"><div><h2>Coming next</h2><p>The next three updates, in order. They are plans, and an item that is not ready moves to a later update.</p><ul class="tz"><li><b>0.1.9</b> Voice that sounds smoother, with better pronunciation of spelled-out terms and fewer made-up answers from the small local model.</li><li><b>0.2.0</b> A second security pass: the red-team tests rerun on Windows, and the confirmation channel measured on a clean install.</li><li><b>0.2.1</b> Engineering tools: KiCad, read-only readings from lab instruments, and phone notifications for long jobs.</li></ul></div><figure class="ill "><div class="disc"><div class="lvsrc"><div class="row"><div class="orbbox" aria-hidden="true"><i></i><i></i><div class="ob-ticks"></div><div class="orb"></div></div></div></div></div><figcaption><b>Illustration.</b> A scripted level drives this orb and its aura. The real orb and its aura follow only the level of your microphone or of MITRA's own voice. With no sound it stays still.</figcaption></figure></div>
 <!--/teaser-->
-</div>0:{"P":null,"b":"kfYYmZtAwSnkf0vhs4vef","p":"/mitra-site","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/mitra-site/_next/static/css/7b61eea54c400edc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/mitra-site/_next/static/css/660249c502f130c7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","style":{"--logo":"url(\"/mitra-site/logo.png\")"},"children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":["$","div",null,{"className":"top-in","children":[["$","a",null,{"className":"brand","href":"#home","aria-label":"MITRA, home","children":[["$","span",null,{"className":"logo","role":"img","aria-label":"MITRA logo"}],"MITRA"]}],["$","div",null,{"className":"tabs","role":"tablist","aria-label":"Sections","id":"tabs","children":[[["$","button","home",{"className":"tab","role":"tab","id":"t-home","aria-controls":"home","data-k":"home","children":["Home",false,false]}],["$","button","howto",{"className":"tab","role":"tab","id":"t-howto","aria-controls":"howto","data-k":"howto","children":["How to use",false,false]}],["$","button","demo",{"className":"tab","role":"tab","id":"t-demo","aria-controls":"demo","data-k":"demo","children":["Demo",false,false]}],["$","button","model",{"className":"tab","role":"tab","id":"t-model","aria-controls":"model","data-k":"model","children":["Model",false,false]}],["$","button","training",{"className":"tab","role":"tab","id":"t-training","aria-controls":"training","data-k":"training","children":["Training",false,false]}],["$","button","algorithm",{"className":"tab","role":"tab","id":"t-algorithm","aria-controls":"algorithm","data-k":"algorithm","children":["Algorithm",false,false]}],["$","button","claude",{"className":"tab","role":"tab","id":"t-claude","aria-controls":"claude","data-k":"claude","children":["Claude and AI",false,false]}],["$","button","apps",{"className":"tab","role":"tab","id":"t-apps","aria-controls":"apps","data-k":"apps","children":["Apps and tools",false,false]}],["$","button","privacy",{"className":"tab","role":"tab","id":"t-privacy","aria-controls":"privacy","data-k":"privacy","children":["Privacy and safety",false,false]}],["$","button","build",{"className":"tab","role":"tab","id":"t-build","aria-controls":"build","data-k":"build","children":["How we build MITRA",["$","svg",null,{"className":"tablock","width":"11","height":"13","viewBox":"0 0 30 34","fill":"none","stroke":"currentColor","strokeWidth":"4","aria-hidden":"true","children":[["$","rect",null,{"x":"4","y":"14","width":"22","height":"17","rx":"3"}],["$","path",null,{"d":"M9 14V9a6 6 0 0 1 12 0v5"}]]}],["$","span",null,{"className":"sr","children":" (locked)"}]]}]],["$","span",null,{"className":"trace","id":"trace","aria-hidden":"true"}]]}],["$","button",null,{"className":"themebtn","id":"themebtn","type":"button","aria-label":"Switch colour theme","children":"Theme"}]]}]}]}],["$","main",null,{"id":"main","tabIndex":-1,"children":[["$","section","home",{"className":"panel","id":"home","role":"tabpanel","aria-labelledby":"t-home","children":[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5"]}],"$L6","$L7","$L8","$L9","$La","$Lb","$Lc","$Ld","$Le"]}],"$Lf","$L10"],null,"$L11"]}],{},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
-1e:I[1246,["974","static/chunks/app/page-9a8d70657fd40a6c.js"],"default"]
-1f:I[8603,["974","static/chunks/app/page-9a8d70657fd40a6c.js"],"default"]
-20:I[4431,[],"OutletBoundary"]
-22:I[5278,[],"AsyncMetadataOutlet"]
-24:I[4431,[],"ViewportBoundary"]
-26:I[4431,[],"MetadataBoundary"]
-27:"$Sreact.suspense"
+</div>0:{"P":null,"b":"2S-GlWf8IQaIYICxYPmtM","p":"/mitra-site","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/mitra-site/_next/static/css/7b61eea54c400edc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/mitra-site/_next/static/css/199c384a0c33b5a4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","style":{"--logo":"url(\"/mitra-site/logo.png\")"},"children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":["$","div",null,{"className":"top-in","children":[["$","a",null,{"className":"brand","href":"#home","aria-label":"MITRA, home","children":[["$","span",null,{"className":"logo","role":"img","aria-label":"MITRA logo"}],"MITRA"]}],["$","div",null,{"className":"tabs","role":"tablist","aria-label":"Sections","id":"tabs","children":[[["$","button","home",{"className":"tab","role":"tab","id":"t-home","aria-controls":"home","data-k":"home","children":["Home",false,false]}],["$","button","howto",{"className":"tab","role":"tab","id":"t-howto","aria-controls":"howto","data-k":"howto","children":["How to use",false,false]}],["$","button","demo",{"className":"tab","role":"tab","id":"t-demo","aria-controls":"demo","data-k":"demo","children":["Demo",false,false]}],["$","button","model",{"className":"tab","role":"tab","id":"t-model","aria-controls":"model","data-k":"model","children":["Model",false,false]}],["$","button","training",{"className":"tab","role":"tab","id":"t-training","aria-controls":"training","data-k":"training","children":["Training",false,false]}],["$","button","algorithm",{"className":"tab","role":"tab","id":"t-algorithm","aria-controls":"algorithm","data-k":"algorithm","children":["Algorithm",false,false]}],["$","button","claude",{"className":"tab","role":"tab","id":"t-claude","aria-controls":"claude","data-k":"claude","children":["Claude and AI",false,false]}],["$","button","apps",{"className":"tab","role":"tab","id":"t-apps","aria-controls":"apps","data-k":"apps","children":["Apps and tools",false,false]}],["$","button","privacy",{"className":"tab","role":"tab","id":"t-privacy","aria-controls":"privacy","data-k":"privacy","children":["Privacy and safety",false,false]}],["$","button","build",{"className":"tab","role":"tab","id":"t-build","aria-controls":"build","data-k":"build","children":["How we build MITRA",["$","svg",null,{"className":"tablock","width":"11","height":"13","viewBox":"0 0 30 34","fill":"none","stroke":"currentColor","strokeWidth":"4","aria-hidden":"true","children":[["$","rect",null,{"x":"4","y":"14","width":"22","height":"17","rx":"3"}],["$","path",null,{"d":"M9 14V9a6 6 0 0 1 12 0v5"}]]}],["$","span",null,{"className":"sr","children":" (locked)"}]]}]],["$","span",null,{"className":"trace","id":"trace","aria-hidden":"true"}]]}],["$","button",null,{"className":"themebtn","id":"themebtn","type":"button","aria-label":"Switch colour theme","children":"Theme"}]]}]}]}],["$","main",null,{"id":"main","tabIndex":-1,"children":[["$","section","home",{"className":"panel","id":"home","role":"tabpanel","aria-labelledby":"t-home","children":[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}],"$L5"]}],"$L6","$L7","$L8","$L9","$La","$Lb","$Lc","$Ld","$Le"]}],"$Lf","$L10"],["$L11"],"$L12"]}],{},null,false]},null,false],"$L13",false]],"m":"$undefined","G":["$14",[]],"s":false,"S":true}
+19:I[8150,["974","static/chunks/app/page-4422e8a539e07b0a.js"],"default"]
+20:I[2441,["974","static/chunks/app/page-4422e8a539e07b0a.js"],"default"]
+21:I[9422,["974","static/chunks/app/page-4422e8a539e07b0a.js"],"default"]
+22:I[3809,[],"OutletBoundary"]
+24:I[4300,[],"AsyncMetadataOutlet"]
+26:I[3809,[],"ViewportBoundary"]
+28:I[3809,[],"MetadataBoundary"]
+29:"$Sreact.suspense"
 5:["$","div",null,{"className":"wrap","children":["$","section",null,{"className":"owner","aria-labelledby":"owner-h","children":[["$","div",null,{"className":"owner-orb ob-sphere","aria-hidden":"true"}],["$","div",null,{"className":"owner-txt","children":[["$","h2",null,{"id":"owner-h","children":"About the owner"}],["$","p",null,{"className":"owner-name","children":"Saideep Kotasthane"}],["$","p",null,{"className":"owner-uni","children":"B.S. (Honors) in Electrical and Computer Engineering (2026), Purdue University Fort Wayne"}],["$","div",null,{"className":"owner-links","children":[["$","a",null,{"className":"owner-ic","href":"https://www.linkedin.com/in/saideep-kotasthane/","target":"_blank","rel":"noopener noreferrer","aria-label":"LinkedIn profile","children":["$","svg",null,{"viewBox":"0 0 24 24","aria-hidden":"true","fill":"currentColor","children":[["$","circle",null,{"cx":"5.2","cy":"5","r":"2.2"}],["$","rect",null,{"x":"3.2","y":"9","width":"4","height":"11.5","rx":".6"}],["$","path",null,{"d":"M10 9h3.8v1.7c.6-1.1 1.9-2 3.7-2 3.2 0 4 2.1 4 5v6.8h-4v-6c0-1.4-.3-2.5-1.8-2.5s-1.8 1.2-1.8 2.6v5.9H10z"}]]}]}],["$","a",null,{"className":"owner-ic","href":"mailto:train.my.mitra@gmail.com","aria-label":"Email train.my.mitra@gmail.com","children":["$","svg",null,{"viewBox":"0 0 24 24","aria-hidden":"true","fill":"none","stroke":"currentColor","strokeWidth":"1.9","strokeLinecap":"round","strokeLinejoin":"round","children":[["$","rect",null,{"x":"2.5","y":"5","width":"19","height":"14","rx":"2.4"}],["$","path",null,{"d":"M3.5 7l8.5 6.2L20.5 7"}]]}]}]]}]]}]]}]}]
-14:T1a96,<div class="wrap">
+15:T1d6b,<div class="wrap">
   <div class="ph"><h2>How to use MITRA</h2><p>From the first launch to your first training run, then a tour of every control in the window.</p></div>
   <div class="block" id="install" style="margin-top:34px">
     <h3>Install MITRA on Windows 11</h3>
-    <p class="instnote">MITRA is a private build. There is no public download page, only a request form on this tab, and the update repository is not open to the public either. The steps below are what the installer does, taken from its code. Only the owner has installed it so far, on two laptops. Anything marked unverified is not documented.</p>
+    <p class="instnote">Start with MITRA 0.1.7 from your invitation. Keep the email open for its checksums and the separate speaker model seed. The seed supplies a model whose original upstream download changed. Use both files below, then get later versions through MITRA's Updates window.</p>
     <ul class="facts">
       <li><b>Windows only</b><span>64-bit Windows 11. The installer exits with code 10 on anything else. No administrator rights are needed.</span></li>
       <li><b>Memory</b><span>The default local model file is 2.74 GB. A measured run of the app plus model peaked near 5.0 GB, and MITRA warns at start when free memory is below the model plus about 2.3 GB. No official minimum RAM is documented.<span class="unv">unverified</span> A laptop with about 7.4 GB usable RAM is tight: close large programs first.</span></li>
       <li><b>Disk</b><span>About 3.4 GB of downloads (computed from the manifest), plus Python packages that are not sized, plus the unpacked files. No minimum is documented.<span class="unv">unverified</span> The installer stops by itself if the drive is too full.</span></li>
     </ul>
     <ol class="inst">
-      <li><h4>Get the installer</h4><p>Use <a href="#getinstaller">Get the installer</a> below: check your PC, then send the request form. The owner replies with a download link and its SHA-256 checksum. Everyone starts with <b>MITRA 0.1.7</b>, in the file <code>mitra-0.1.7-seq8.zip</code>. Newer versions arrive afterwards through Check for updates inside the app. Download the zip into your <b>Downloads</b> folder.</p></li>
-      <li><h4>Check the file</h4><p>Open <b>PowerShell</b> from the Start menu (no administrator needed). Copy these two lines and press Enter.</p><pre>cd "$env:USERPROFILE\Downloads"
-Get-FileHash .\mitra-0.1.7-seq8*.zip -Algorithm SHA256</pre><p>The long code shown under <code>Hash</code> must match the one in your email (capital or small letters do not matter). If it differs, stop. If more than one file is listed, use the line for the zip you just downloaded.</p></li>
-      <li><h4>Extract and install</h4><p>In the same PowerShell window, copy these lines and press Enter. They unpack the MITRA 0.1.7 zip into a folder called <code>mitra-setup</code> and start the installer.</p><pre>$zip = Get-ChildItem .\mitra-0.1.7-seq8*.zip | Sort-Object LastWriteTime | Select-Object -Last 1
-Expand-Archive $zip.FullName -DestinationPath .\mitra-setup -Force
-.\mitra-setup\deploy\windows\install.cmd</pre><p>Keep the <code>.\</code> at the start of the last line: PowerShell will not run the installer without it.</p></li>
+      <li><h4>Get the installer</h4><p>Request access with <a href="#getinstaller">Get the installer</a> below. Download the supplied <code>mitra-0.1.7-seq8.zip</code> to your Downloads folder. Keep the filename exactly as shown. Everyone starts with <b>MITRA 0.1.7</b>.</p></li>
+      <li><h4>Get the model seed</h4><p>Also download <code>MITRA-0.1.7-speaker-seed.zip</code> from the private link supplied with your invitation. If you received only the installer link, contact the sender for the seed before continuing. Both files belong in Downloads.</p></li>
+      <li><h4>Check both files</h4><p>Open PowerShell from the Start menu. Administrator access is not needed. Run these commands and compare each complete hash with its matching checksum in your email.</p><pre>Set-Location "$env:USERPROFILE\Downloads"
+Get-FileHash -LiteralPath .\mitra-0.1.7-seq8.zip -Algorithm SHA256
+Get-FileHash -LiteralPath .\MITRA-0.1.7-speaker-seed.zip -Algorithm SHA256</pre><p>The original installer checksum is <code class="insthash">7b218ba5c0f4265e45e46084864ec7c959ca2f53a08da9c0eea38bab72308f68</code>. The seed checksum is <code class="insthash">5f629061d3414bf255bac475b8a732cb7590f2b576ed9b39d1ab4b37be562fca</code>. If either checksum differs or a file is missing, stop and contact the sender. Capital and small letters in the hash are equivalent.</p></li>
+      <li><h4>Extract and install</h4><p>After both hashes match, run this block in the same PowerShell window. It creates a new setup folder for this attempt and passes the verified seed to the installer.</p><pre>&amp; {
+$ErrorActionPreference = 'Stop'
+$setup = Join-Path $env:TEMP ("mitra-setup-" + [guid]::NewGuid().ToString('N'))
+New-Item -ItemType Directory -Path $setup -ErrorAction Stop | Out-Null
+Expand-Archive -LiteralPath .\mitra-0.1.7-seq8.zip -DestinationPath $setup -ErrorAction Stop
+$seed = Join-Path $setup 'speaker-seed'
+Expand-Archive -LiteralPath .\MITRA-0.1.7-speaker-seed.zip -DestinationPath $seed -ErrorAction Stop
+&amp; (Join-Path $setup 'deploy\windows\install.cmd') -SeedDir $seed
+}</pre><p>Keep the PowerShell window open until installation finishes. If extraction reports an error, stop and contact the sender.</p></li>
       <li><h4>Answer the two questions</h4><p>The installer first asks whether the two zip checksums matched. It then lists every file it may download, with sizes, the program folder and the data folder, and asks <code>Download and install? [y/N]</code>. Pressing Enter or answering no stops before anything is downloaded.</p></li>
       <li><h4>Wait for the downloads</h4><p>Total about 3.4 GB: Python 3.13.3 (34 MB), the llama.cpp CPU engine (19 MB) and Vulkan engine (33 MB), the Qwen3.5-4B model (2.74 GB), and the voice models (about 553 MB). The installer also fetches hash-locked Python packages whose sizes it does not list. Every file is checked against a signed list. The program goes to <code>%LOCALAPPDATA%\Programs\MITRA</code>. Your data goes to <code>%LOCALAPPDATA%\mitra</code>, or to the folder in the <code>MITRA_HOME</code> variable if you set one.</p></li>
-      <li><h4>If the install stops, or says "An app folder already exists"</h4><p>This happens when an earlier try did not finish: it leaves a folder behind, and the installer will not write over it. Only do this if MITRA does not open from the Start menu. These lines rename the leftover folder (nothing is deleted) and start the installer again. Files already downloaded and checked are kept in your data folder.</p><pre>Rename-Item "$env:LOCALAPPDATA\Programs\MITRA" ("MITRA.old-" + (Get-Date -Format HHmmss))
-cd "$env:USERPROFILE\Downloads"
-.\mitra-setup\deploy\windows\install.cmd</pre><p>If MITRA does open, you already have it: use Check for updates inside the app.</p></li>
+      <li><h4>If installation stops</h4><p>Keep the PowerShell error and exit code and send them to the person who invited you. A checksum or byte-count mismatch needs investigation before another attempt. Use the verified seed above for the speaker model.</p><p>If the installer exits 20 with <b>An app folder already exists</b>, an earlier attempt may have left an incomplete program folder. First check whether MITRA opens from Start. If it opens, use its Updates window. If it does not, contact the sender to confirm recovery before moving the incomplete program folder aside. Keep <code>%LOCALAPPDATA%\mitra</code>, your personal data folder, in place. The sender can guide a retry with the seed.</p></li>
       <li><h4>Start MITRA</h4><p>When the installer finishes with exit code 0, it adds a Start menu shortcut named MITRA and an entry in Settings, Apps. Open MITRA from the Start menu.</p></li>
       <li><h4>First run setup</h4><p>A setup wizard walks through language, privacy text, your machine, the model, folders, microphone, push-to-talk, voice output, your Windows Hello or password, and an optional Claude link. Voice output, Claude, voice login and persona can be skipped. Voice login is optional and off by default, and it has not been tested on Windows. Choose local only if you want nothing sent away.</p></li>
       <li><h4>Talk to it</h4><p>Hold F9 and start with the wake phrase, "Hey MITRA", then your request. Only the words after the phrase are used. This wake rule is in the 0.1.8 line and is on by default there. Whether your installed version has it is not confirmed.<span class="unv">unverified</span> Typing always works.</p></li>
-      <li><h4>How updates arrive</h4><p>Press Check for updates, or leave Check by itself on. MITRA checks every 30 minutes, after two quiet hours once a day, and goes back to 30 minutes when a release appears. The Updates window lists releases newest first with version, type and notes. Installing asks for Windows Hello (or your Windows password) once, then MITRA restarts by itself. Security and bug-fix releases cannot be reverted by hand. Feature releases can. If a release fails to start twice, MITRA rolls back on its own. How a new machine gets access to the private update repository is not documented.<span class="unv">unverified</span></p></li>
+      <li><h4>How updates arrive</h4><p>Press Check for updates, or leave Check by itself on. MITRA checks every 30 minutes, after two quiet hours once a day, and goes back to 30 minutes when a release appears. The Updates window lists releases newest first with version, type and notes. Installing asks for Windows Hello (or your Windows password) once, then MITRA restarts by itself. Security and bug-fix releases cannot be reverted by hand. Feature releases can. If a release fails to start twice, MITRA rolls back on its own. Update access is supplied separately by email. If the Updates window reports an access error, contact the sender.</p></li>
       <li><h4>Uninstall</h4><p>Close MITRA, then run <code>uninstall.cmd</code> from the program folder, or choose MITRA in Settings, Apps, Installed apps. Both remove the program and the shortcut and keep your data folder. Deleting the data folder is a manual step, and no purge tool exists yet. Windows behaviour of the uninstaller has not been tested.<span class="unv">unverified</span></p></li>
       <li><h4>Send feedback</h4><p>Use the round button in the corner of the window. It opens a short form that saves on your PC only, with an optional screenshot and the last error lines. Nothing is uploaded. There is no public tracker, so pass what you wrote to the owner directly.</p></li>
     </ol>
   </div>
-</div>6:["$","section","howto",{"className":"panel","id":"howto","role":"tabpanel","aria-labelledby":"t-howto","hidden":true,"children":[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$14"}}],"$L15","$L16"]}]
-17:T636,<div class="demo-wide">
+</div>6:["$","section","howto",{"className":"panel","id":"howto","role":"tabpanel","aria-labelledby":"t-howto","hidden":true,"children":[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$15"}}],"$L16","$L17"]}]
+18:T636,<div class="demo-wide">
   <div class="demohead"><h2>Live demo</h2><p>A scripted simulation of the Windows app. It plays a short tour once, then you can pick a scenario or type into the window.</p></div>
   <div class="dtools" id="dsc" role="group" aria-label="Simulation controls">
     <button type="button" class="tour" id="tourbtn">Play the tour</button>
@@ -93,8 +101,8 @@ cd "$env:USERPROFILE\Downloads"
   </div>
   <div id="demoHost"></div>
   <div class="dnote"><span class="simflag">Scripted simulation</span><span>This is the window as planned for release 0.1.8: the voice orb at the centre, live work as small orbs on the arc above it, settings and feedback as small orbs below, and each question as the heading of its answer. It is a design preview, not the app you can install today. Example text, folder names and times are made up, training is sped up, and the Windows prompt is a separate window in the real app. Folders, Audio, Train, Settings and Companion show only a short note for now. The Updates window shows an example release list and checks nothing.</span></div>
-</div>7:["$","section","demo",{"className":"panel","id":"demo","role":"tabpanel","aria-labelledby":"t-demo","hidden":true,"dangerouslySetInnerHTML":{"__html":"$17"}}]
-18:Td24b,<div class="wrap">
+</div>7:["$","section","demo",{"className":"panel","id":"demo","role":"tabpanel","aria-labelledby":"t-demo","hidden":true,"children":[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$18"}}],["$","$L19",null,{}]]}]
+1a:Td24b,<div class="wrap">
   <div class="ph"><h2>How we picked the model</h2><p>MITRA is not tied to one model. The default on the test laptop is a 4B model running on the CPU, chosen by our own tool-calling test and by measuring the machine. Every number below is labelled as <span class="o m">measured</span><span class="o c">computed</span> or <span class="o a">assumed</span>.</p></div>
 
   <div class="block">
@@ -157,8 +165,8 @@ cd "$env:USERPROFILE\Downloads"
     <div class="block"><h3>Claude, when you want it</h3><p>Questions that need depth can go to Claude on your own subscription. See the Claude and AI tab for how it works and how to link it.</p></div>
     <div class="block"><h3>A model that learns your work</h3><p>The Training tab shows how a personal adapter is trained on a GPU server and what happens when it comes back.</p></div>
   </div>
-</div>8:["$","section","model",{"className":"panel","id":"model","role":"tabpanel","aria-labelledby":"t-model","hidden":true,"dangerouslySetInnerHTML":{"__html":"$18"}}]
-19:T182d,<div class="wrap">
+</div>8:["$","section","model",{"className":"panel","id":"model","role":"tabpanel","aria-labelledby":"t-model","hidden":true,"dangerouslySetInnerHTML":{"__html":"$1a"}}]
+1b:T182d,<div class="wrap">
   <div class="ph"><h2>Training, step by step</h2><p>"Train my model" teaches MITRA from your own folders. The laptop does the sorting, a GPU server does the training, and nothing changes on your laptop until you approve the result.</p></div>
   <div class="pipe"><svg viewBox="0 0 980 270" role="img" aria-label="Diagram: laptop sorts and filters files, sends them over encrypted SSH to a GPU server with four RTX 2080 Ti cards, which trains an adapter and returns a report that you approve or decline"><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#2fd8f7"/></marker></defs>
 <circle class="orbn" cx="105" cy="46" r="24"/><text x="105" y="100" text-anchor="middle">Your laptop</text>
@@ -202,8 +210,8 @@ cd "$env:USERPROFILE\Downloads"
       </div>
     </div>
   </div>
-</div>9:["$","section","training",{"className":"panel","id":"training","role":"tabpanel","aria-labelledby":"t-training","hidden":true,"dangerouslySetInnerHTML":{"__html":"$19"}}]
-1a:T147c,<div class="wrap">
+</div>9:["$","section","training",{"className":"panel","id":"training","role":"tabpanel","aria-labelledby":"t-training","hidden":true,"dangerouslySetInnerHTML":{"__html":"$1b"}}]
+1c:T147c,<div class="wrap">
   <div class="ph"><h2>How a request becomes an action</h2><p>Speech and typing share one path from the model onward. Code, not the model, decides what is allowed.</p></div>
 
   <div class="grid2">
@@ -273,8 +281,8 @@ cd "$env:USERPROFILE\Downloads"
     <div class="cap" id="cap" aria-live="polite"></div>
   </div>
 </div>
-</div>a:["$","section","algorithm",{"className":"panel","id":"algorithm","role":"tabpanel","aria-labelledby":"t-algorithm","hidden":true,"dangerouslySetInnerHTML":{"__html":"$1a"}}]
-1b:T1325,<div class="wrap">
+</div>a:["$","section","algorithm",{"className":"panel","id":"algorithm","role":"tabpanel","aria-labelledby":"t-algorithm","hidden":true,"dangerouslySetInnerHTML":{"__html":"$1c"}}]
+1d:T1325,<div class="wrap">
   <div class="ph"><h2>Claude and AI</h2><p>MITRA answers most things on the laptop. For questions that need depth it can ask Claude, using the subscription you already have, and it can use a model server you run.</p></div>
   <div class="pipe"><svg viewBox="0 0 980 256" role="img" aria-label="Diagram: your words reach a local router, which answers short and tool requests locally and sends questions that need depth to Claude through Claude Code on your own login, then MITRA speaks the answer"><defs><marker id="ar2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#2fd8f7"/></marker></defs>
 <circle class="orbn" cx="24" cy="115" r="12"/><circle class="port" cx="160" cy="115" r="3"/><text x="46" y="110">Your words</text><text class="s" x="46" y="130">voice or typed</text>
@@ -311,8 +319,8 @@ set MITRA_SERVER_KEY=your-key
       <p>Plain <code>http</code> is accepted only for loopback, private-network, Tailscale and <code>.local</code> addresses. Anything else must use https. The server is asked first, and Claude is the fallback unless you add <code>--no-claude</code>. <code>--server-big-model</code> names a stronger model for answers that must be right.</p>
     </div>
   </div>
-</div>b:["$","section","claude",{"className":"panel","id":"claude","role":"tabpanel","aria-labelledby":"t-claude","hidden":true,"dangerouslySetInnerHTML":{"__html":"$1b"}}]
-1c:Te96,<div class="wrap">
+</div>b:["$","section","claude",{"className":"panel","id":"claude","role":"tabpanel","aria-labelledby":"t-claude","hidden":true,"dangerouslySetInnerHTML":{"__html":"$1d"}}]
+1e:Te96,<div class="wrap">
   <div class="ph"><h2>Apps and tools</h2><p>An honest table. Each row says what exists today and what does not. Names are used only to say what a file format or tool is. Nothing here is a partnership.</p></div>
   <div class="filt" role="group" aria-label="Filter by status" id="filt">
     <button type="button" aria-pressed="true" data-f="all">All</button>
@@ -338,8 +346,8 @@ set MITRA_SERVER_KEY=your-key
     <div class="mrow" data-s="not"><b>Vivado, Quartus, MATLAB, LTspice and the rest</b><span>Nothing built for them. Files they produce may still be readable if they are plain text, but there is no integration.</span><span class="chip not">Not yet</span></div>
   </div>
   <div class="note" style="margin-top:22px"><p>Source: the tool, MCP, training-prep and protocol code, and the KiCad example config, checked on 2026-12-02.</p></div>
-</div>c:["$","section","apps",{"className":"panel","id":"apps","role":"tabpanel","aria-labelledby":"t-apps","hidden":true,"dangerouslySetInnerHTML":{"__html":"$1c"}}]
-1d:T9f9,<div class="wrap">
+</div>c:["$","section","apps",{"className":"panel","id":"apps","role":"tabpanel","aria-labelledby":"t-apps","hidden":true,"dangerouslySetInnerHTML":{"__html":"$1e"}}]
+1f:T9f9,<div class="wrap">
   <div class="ph"><h2>Privacy and safety</h2><p>Local is the default. The few routes that leave the laptop are optional and listed here.</p></div>
   <div class="nets">
     <div class="nb loc"><h3>Stays on this PC</h3><ul>
@@ -369,15 +377,16 @@ set MITRA_SERVER_KEY=your-key
       <p>Secret filtering lowers the chance of a leak. It cannot recognise every sensitive sentence. For training, only the start of a text file is checked for passwords or keys, and file contents are otherwise sent as they are.</p>
       <p>The privacy text is a draft. Human review and Windows verification are still open.</p></div>
   </div>
-</div>d:["$","section","privacy",{"className":"panel","id":"privacy","role":"tabpanel","aria-labelledby":"t-privacy","hidden":true,"dangerouslySetInnerHTML":{"__html":"$1d"}}]
-e:["$","section","build",{"className":"panel","id":"build","role":"tabpanel","aria-labelledby":"t-build","hidden":true,"children":["$","$L1e",null,{}]}]
+</div>d:["$","section","privacy",{"className":"panel","id":"privacy","role":"tabpanel","aria-labelledby":"t-privacy","hidden":true,"dangerouslySetInnerHTML":{"__html":"$1f"}}]
+e:["$","section","build",{"className":"panel","id":"build","role":"tabpanel","aria-labelledby":"t-build","hidden":true,"children":["$","$L20",null,{}]}]
 f:["$","footer",null,{"dangerouslySetInnerHTML":{"__html":"<div class=\"wrap\">\n  <p><b>MITRA</b> is a private personal project, currently Proto v2. There is no public download. You can ask for the installer on the How to tab.</p>\n  <p>The demo and flow diagram are simulations with scripted text. Example file names, folders, readings and times are made up for them.</p>\n  <p>Fonts are self-hosted under the SIL Open Font License 1.1. <a href=\"FONT-LICENSES.txt\">Font licences</a>. This site sets no cookies, runs no analytics and loads nothing from other servers. The one exception is the installer request form, which contacts Google Forms only when you press send.</p>\n  <p>Contact: <a href=\"mailto:train.my.mitra@gmail.com\">train.my.mitra@gmail.com</a></p>\n</div>"}}]
-10:["$","$L1f",null,{}]
-11:["$","$L20",null,{"children":["$L21",["$","$L22",null,{"promise":"$@23"}]]}]
-12:["$","$1","h",{"children":[null,[["$","$L24",null,{"children":"$L25"}],null],["$","$L26",null,{"children":["$","div",null,{"hidden":true,"children":["$","$27",null,{"fallback":null,"children":"$L28"}]}]}]]}]
-29:I[7005,["974","static/chunks/app/page-9a8d70657fd40a6c.js"],"default"]
-15:["$","div",null,{"className":"wrap","children":["$","$L29",null,{}]}]
-2a:T1282,<div class="wrap">
+10:["$","$L21",null,{}]
+11:["$","link","0",{"rel":"stylesheet","href":"/mitra-site/_next/static/css/bb97f7673c44f086.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+12:["$","$L22",null,{"children":["$L23",["$","$L24",null,{"promise":"$@25"}]]}]
+13:["$","$1","h",{"children":[null,[["$","$L26",null,{"children":"$L27"}],null],["$","$L28",null,{"children":["$","div",null,{"hidden":true,"children":["$","$29",null,{"fallback":null,"children":"$L2a"}]}]}]]}]
+2b:I[510,["974","static/chunks/app/page-4422e8a539e07b0a.js"],"default"]
+16:["$","div",null,{"className":"wrap","children":["$","$L2b",null,{}]}]
+2c:T1282,<div class="wrap">
   <div class="grid2" style="margin-top:46px">
     <ol class="guide">
       <li><div><b>Install</b><span>Follow the install steps above. There is no public download, so ask for the installer with the Get the installer form, and the owner sends it.</span></div></li>
@@ -410,9 +419,9 @@ f:["$","footer",null,{"dangerouslySetInnerHTML":{"__html":"<div class=\"wrap\">\
     </figure>
     <ol class="callouts wt-list" aria-label="What each part does"></ol>
   </div>
-</div>16:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2a"}}]
-25:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-21:null
-2b:I[622,[],"IconMark"]
-23:{"metadata":[["$","title","0",{"children":"MITRA Voice Assistant"}],["$","meta","1",{"name":"description","content":"MITRA is a voice-first, local-first Windows assistant for engineers. Explore a scripted simulation of the app, how it works, and which tools it supports."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"icon","href":"/mitra-site/logo.png"}],["$","$L2b","4",{}]],"error":null,"digest":"$undefined"}
-28:"$23:metadata"
+</div>17:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2c"}}]
+27:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+23:null
+2d:I[4580,[],"IconMark"]
+25:{"metadata":[["$","title","0",{"children":"MITRA Voice Assistant"}],["$","meta","1",{"name":"description","content":"MITRA is a voice-first, local-first Windows assistant for engineers. Explore a scripted simulation of the app, how it works, and which tools it supports."}],["$","meta","2",{"name":"robots","content":"index, follow"}],["$","link","3",{"rel":"icon","href":"/mitra-site/logo.png"}],["$","$L2d","4",{}]],"error":null,"digest":"$undefined"}
+2a:"$25:metadata"
